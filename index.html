@@ -1,983 +1,314 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" class="scroll-smooth">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scholar Link Ltd | خدمات القبولات الجامعية والتأشيرات الدراسية حول العالم</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & Cairo -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Lucide Icons CDN -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#f0f4f8',
-                            100: '#d9e2ec',
-                            500: '#102a43',
-                            600: '#0b69a3',
-                            700: '#035388',
-                            800: '#012840',
-                            gold: '#d4af37',
-                            goldHover: '#b89628'
-                        }
-                    },
-                    fontFamily: {
-                        ar: ['Cairo', 'sans-serif'],
-                        en: ['Inter', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Cairo', 'Inter', sans-serif;
-            transition: all 0.3s ease;
-        }
-        .hero-gradient {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #020617 100%);
-        }
-        .gold-gradient-text {
-            background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 50%, #d97706 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scholar Link Ltd | استشارات الدراسة وبناء ملف التقديم</title>
+<meta name="claude:search" content="A bilingual Arabic and English website for an education and career consultancy. Visitors read about study and career consultation, course selection, and building a strong application file for university or job applications, then reach out via WhatsApp and official channels. Bold blue hero with an illustrated document folder, service cards, checklists, steps and an FAQ.">
+<meta name="description" content="Scholar Link Ltd: استشارات دراسية ومهنية، اختيار البرامج والدورات، وبناء ملف تقديم قوي للدراسة أو العمل في الخارج. Study & career consultation and strong application files.">
+<meta property="og:title" content="Scholar Link Ltd | Study & career consultation">
+<meta property="og:description" content="We help you choose the right course and build a strong application file for study or work abroad.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.scholarlinkltd.com/">
+<link rel="canonical" href="https://www.scholarlinkltd.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Scholar Link Ltd","url":"https://www.scholarlinkltd.com/","email":"info@scholarlinkltd.com","telephone":"+60116770849","areaServed":"Worldwide","availableLanguage":["Arabic","English"],"description":"Study and career consultation, course selection and application file preparation for study or work abroad."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0f1f);--soft:light-dark(#eef0ff,#161a33);--ink:light-dark(#12141c,#eceefa);--mute:light-dark(#4a4f63,#aab0cc);--blue:light-dark(#1f2fd0,#2a39d6);--accent:#ff6a4d;--line:light-dark(#d9dcef,#2a2f52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-weight:700}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:19px}
+p{margin:0 0 1em}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.lead{color:var(--mute);max-width:62ch;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:600}
+.btn.pri{background:var(--accent);color:#1a0a05}.btn.sec{border-color:currentColor;background:transparent;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-white">
+<body>
 
-    <!-- LANGUAGE SELECTION MODAL -->
-    <div id="langModal" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/85 backdrop-blur-md transition-opacity duration-300">
-        <div class="bg-white rounded-3xl shadow-2xl p-8 max-w-md w-full mx-4 text-center transform border border-amber-500/20">
-            <div class="w-16 h-16 bg-slate-900 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg border border-amber-500/30">
-                <i data-lucide="globe-2" class="w-10 h-10 text-amber-400"></i>
-            </div>
-            <h2 class="text-2xl font-bold text-slate-900 mb-2">Scholar Link Ltd</h2>
-            <p class="text-slate-600 mb-8 text-sm">اختر لغة الموقع للمتابعة / Choose your language to continue</p>
-            <div class="grid grid-cols-2 gap-4">
-                <button onclick="selectLanguage('ar')" class="flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-200 hover:border-amber-500 hover:bg-amber-50/50 transition-all group">
-                    <span class="text-3xl mb-1">🌍 🇮🇶 🇲🇾</span>
-                    <span class="font-bold text-slate-800 group-hover:text-amber-600">العربية</span>
-                </button>
-                <button onclick="selectLanguage('en')" class="flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-200 hover:border-amber-500 hover:bg-amber-50/50 transition-all group">
-                    <span class="text-3xl mb-1">🌐 🇬🇧 🇺🇸</span>
-                    <span class="font-bold text-slate-800 group-hover:text-amber-600">English</span>
-                </button>
-            </div>
-        </div>
-    </div>
+<style>
+header{position:sticky;top:0;z-index:10;background:var(--blue);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
+.logo{font-weight:700;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{flex:none}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-inline-start:auto}
+nav a{text-decoration:none;opacity:.9;padding:6px 0}nav a:hover{opacity:1;text-decoration:underline}
+.hd-act{display:flex;gap:10px}
+.lang{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;min-height:44px;padding:6px 16px;font:inherit;cursor:pointer}
+header .btn.pri{min-height:44px;padding:6px 18px}
+@media(max-width:860px){nav{display:none}.hd-act{margin-inline-start:auto}}
+@media(max-width:420px){header .btn.pri{display:none}}
+</style>
+<header>
+<div class="wrap">
+<a class="logo" href="#top" aria-label="Scholar Link Ltd">
+<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#ff6a4d"/><path d="M8 13l9-5 9 5-9 5z" fill="#fff"/><path d="M12 16v5c3 2.5 7 2.5 10 0v-5" fill="none" stroke="#fff" stroke-width="2"/></svg>
+Scholar Link</a>
+<nav aria-label="Main">
+<a href="#services"><span class="ar">خدماتنا</span><span class="en">Services</span></a>
+<a href="#file"><span class="ar">الملف القوي</span><span class="en">Strong file</span></a>
+<a href="#process"><span class="ar">كيف نعمل</span><span class="en">How it works</span></a>
+<a href="#faq"><span class="ar">الأسئلة الشائعة</span><span class="en">FAQ</span></a>
+<a href="#contact"><span class="ar">تواصل معنا</span><span class="en">Contact</span></a>
+</nav>
+<div class="hd-act">
+<button class="lang" id="langBtn" type="button"><span class="ar">English</span><span class="en">العربية</span></button>
+<a class="btn pri" href="https://wa.me/601167770849"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
+</div>
+</div>
+</header>
 
-    <!-- NAVIGATION BAR -->
-    <header class="sticky top-0 z-40 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Brand Logo -->
-            <a href="#" class="flex items-center gap-3">
-                <div class="w-11 h-11 bg-gradient-to-tr from-amber-500 to-amber-300 rounded-xl flex items-center justify-center shadow-lg shadow-amber-500/20 text-slate-950 font-black text-xl">
-                    S
-                </div>
-                <div class="flex flex-col">
-                    <span class="font-extrabold text-lg tracking-tight leading-tight text-white">SCHOLAR <span class="text-amber-400">LINK</span> LTD</span>
-                    <span class="text-xs text-slate-400 tracking-wider" data-i18n="logoSub">خدمات القبولات الجامعية العالمية</span>
-                </div>
-            </a>
+<style>
+.hero{background:var(--blue);color:#fff;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,54px);line-height:1.12}
+.hero p{font-size:18px;opacity:.92;max-width:52ch}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
+.hero .tags li{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 14px;font-size:14px}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:460px;margin:0 auto}}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<div>
+<h1><span class="ar">ملفك القوي هو طريقك إلى الدراسة أو العمل في الخارج</span><span class="en">A strong file is your way into study or work abroad</span></h1>
+<p><span class="ar">نساعدك على اختيار التخصص والبرنامج المناسب لك، ونبني معك ملف تقديم متكاملاً — سيرة ذاتية، خطاب دافع، ومستندات مرتبة ومراجعة — لتتقدم بثقة إلى الجامعة أو الوظيفة.</span><span class="en">We help you choose the right course and programme, then build a complete application file with you — CV, personal statement and checked, organised documents — so you can apply to a university or a job with confidence.</span></p>
+<div class="ctas">
+<a class="btn pri" href="#contact"><span class="ar">احجز استشارتك</span><span class="en">Book a consultation</span></a>
+<a class="btn sec" href="#services"><span class="ar">تعرّف على خدماتنا</span><span class="en">Explore our services</span></a>
+</div>
+<ul class="tags">
+<li><span class="ar">بكالوريوس · ماجستير · دكتوراه</span><span class="en">Bachelor · Master · PhD</span></li>
+<li><span class="ar">دورات لغة ودورات مهنية</span><span class="en">Language & professional courses</span></li>
+<li><span class="ar">ملفات التوظيف</span><span class="en">Job application files</span></li>
+</ul>
+</div>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 420">
+<ellipse cx="250" cy="392" rx="190" ry="16" fill="#000" opacity=".18"/>
+<path d="M60 120h130l22 24h208v236H60z" fill="#ff6a4d"/>
+<g transform="rotate(-7 200 230)"><rect x="96" y="90" width="190" height="250" rx="10" fill="#fff"/><circle cx="136" cy="134" r="22" fill="#c9cefa"/><rect x="170" y="120" width="90" height="10" rx="5" fill="#1f2fd0"/><rect x="170" y="140" width="64" height="8" rx="4" fill="#c9cefa"/><g fill="#d9dcef"><rect x="116" y="180" width="150" height="8" rx="4"/><rect x="116" y="198" width="130" height="8" rx="4"/><rect x="116" y="216" width="142" height="8" rx="4"/><rect x="116" y="248" width="150" height="8" rx="4"/><rect x="116" y="266" width="110" height="8" rx="4"/><rect x="116" y="284" width="136" height="8" rx="4"/></g><text x="116" y="320" font-size="15" font-weight="700" fill="#1f2fd0" font-family="system-ui">CV</text></g>
+<g transform="rotate(6 330 220)"><rect x="236" y="96" width="176" height="230" rx="10" fill="#f6f4ee"/><rect x="252" y="112" width="144" height="198" rx="6" fill="none" stroke="#c7b27a" stroke-width="2"/><rect x="284" y="140" width="80" height="10" rx="5" fill="#8a7440"/><g fill="#d8cfb3"><rect x="272" y="170" width="104" height="7" rx="3"/><rect x="280" y="186" width="88" height="7" rx="3"/><rect x="272" y="202" width="104" height="7" rx="3"/></g><circle cx="324" cy="262" r="24" fill="#ff6a4d"/><path d="M312 282l-6 24 18-10 18 10-6-24" fill="#ff6a4d"/><circle cx="324" cy="262" r="14" fill="none" stroke="#fff" stroke-width="2"/></g>
+<g transform="rotate(-3 160 320)"><rect x="92" y="268" width="116" height="84" rx="10" fill="#14215f"/><circle cx="150" cy="302" r="18" fill="none" stroke="#c7b27a" stroke-width="2"/><path d="M132 302h36M150 284c-8 10-8 26 0 36M150 284c8 10 8 26 0 36" stroke="#c7b27a" stroke-width="1.6" fill="none"/><rect x="118" y="330" width="64" height="6" rx="3" fill="#c7b27a"/></g>
+<path d="M50 200h380v190H50z" fill="#ff8466"/>
+<path d="M50 200h380v190H50z" fill="none"/>
+<circle cx="398" cy="196" r="38" fill="#fff"/><path d="M380 197l12 12 24-26" fill="none" stroke="#1f2fd0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240" y="300" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" font-family="IBM Plex Sans Arabic,system-ui">Ready to apply</text>
+<text x="240" y="338" text-anchor="middle" font-size="22" fill="#fff" opacity=".9" font-family="IBM Plex Sans Arabic,system-ui">جاهز للتقديم</text>
+</svg>
+</div>
+</div>
+</section>
 
-            <!-- Desktop Nav Links -->
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
-                <a href="#about" class="hover:text-amber-400 transition-colors" data-i18n="navAbout">عن الشركة</a>
-                <a href="#services" class="hover:text-amber-400 transition-colors" data-i18n="navServices">خدماتنا</a>
-                <a href="#universities" class="hover:text-amber-400 transition-colors" data-i18n="navUniversities">الجامعات حول العالم</a>
-                <a href="#process" class="hover:text-amber-400 transition-colors" data-i18n="navProcess">خطوات التقديم</a>
-                <a href="#contact" class="hover:text-amber-400 transition-colors" data-i18n="navContact">تواصل معنا</a>
-            </nav>
+<style>
+.who .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.who .c{background:var(--soft);border-radius:18px;padding:26px}
+.who .c b{display:block;font-size:20px;margin-bottom:6px}
+.who .c p{color:var(--mute);margin:0}
+@media(max-width:760px){.who .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="who">
+<div class="wrap">
+<h2><span class="ar">لمن نقدّم خدماتنا؟</span><span class="en">Who we help</span></h2>
+<p class="lead"><span class="ar">لا يهم أين تريد أن تدرس أو تعمل — ما يهم هو أن يكون ملفك واضحاً ومقنعاً ومكتملاً.</span><span class="en">Wherever you want to study or work, what matters is a file that is clear, convincing and complete.</span></p>
+<div class="grid">
+<div class="c"><b><span class="ar">الطلاب</span><span class="en">Students</span></b><p><span class="ar">خريجو الثانوية والجامعة الراغبون في البكالوريوس أو الماجستير أو الدكتوراه.</span><span class="en">School and university graduates applying for a bachelor's, master's or PhD.</span></p></div>
+<div class="c"><b><span class="ar">متعلمو اللغة والمهارات</span><span class="en">Language & skills learners</span></b><p><span class="ar">من يحتاج دورة لغة أو اختبار IELTS/TOEFL أو دورة مهنية قصيرة.</span><span class="en">Anyone who needs a language course, an IELTS/TOEFL test or a short professional course.</span></p></div>
+<div class="c"><b><span class="ar">الباحثون عن عمل</span><span class="en">Job seekers</span></b><p><span class="ar">مهنيون يريدون التقدم لوظائف داخل بلدهم أو خارجه بملف احترافي.</span><span class="en">Professionals applying for jobs at home or abroad with a professional file.</span></p></div>
+</div>
+</div>
+</section>
 
-            <!-- Language Switcher & WhatsApp Direct CTA -->
-            <div class="flex items-center gap-3">
-                <button onclick="toggleLanguage()" class="flex items-center gap-2 bg-slate-800 hover:bg-slate-700 px-3 py-2 rounded-xl border border-slate-700 text-xs font-semibold text-amber-400 transition-all">
-                    <i data-lucide="languages" class="w-4 h-4"></i>
-                    <span id="langBtnText">EN</span>
-                </button>
-                <a href="https://wa.me/601167770849" target="_blank" class="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 rounded-xl shadow-lg shadow-emerald-600/20 text-xs sm:text-sm transition-all transform hover:-translate-y-0.5">
-                    <i data-lucide="message-circle" class="w-4 h-4"></i>
-                    <span data-i18n="navCTA">تواصل عبر الواتساب</span>
-                </a>
-            </div>
-        </div>
-    </header>
+<style>
+#services{background:var(--soft)}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.svc article{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:28px}
+.svc .ic{width:48px;height:48px;border-radius:14px;background:var(--blue);display:grid;place-items:center;margin-bottom:16px}
+.svc p{color:var(--mute);margin:0}
+@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="services">
+<div class="wrap">
+<h2><span class="ar">خدماتنا</span><span class="en">Our services</span></h2>
+<p class="lead"><span class="ar">نرافقك من أول سؤال حتى تقديم الطلب، بخدمات تختار منها ما تحتاجه فقط.</span><span class="en">We support you from your first question to the final submission — choose only the services you need.</span></p>
+<div class="svc" id="svc"></div>
+</div>
+</section>
 
-    <!-- HERO SECTION -->
-    <section class="hero-gradient relative text-white py-24 lg:py-32 overflow-hidden">
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(212,175,55,0.12),transparent_50%)]"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-7 text-right" id="heroTextContainer">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold mb-6">
-                        <i data-lucide="globe" class="w-4 h-4"></i>
-                        <span data-i18n="heroBadge">بوابتك الموثوقة للدراسة في أضخم جامعات العالم</span>
-                    </div>
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
-                        <span data-i18n="heroTitle1">حقق حلمك الأكاديمي مع</span> <br/>
-                        <span class="gold-gradient-text">Scholar Link Ltd</span>
-                    </h1>
-                    <p class="text-slate-300 text-lg leading-relaxed mb-8 max-w-2xl" data-i18n="heroDescription">
-                        نقدم خدمات القبولات الجامعية المضمونة، واستشارات التأشيرات الدراسية في ماليزيا، بريطانيا، أمريكا، كندا، أستراليا، تركيا ومختلف دول العالم بكل احترافية.
-                    </p>
-                    <div class="flex flex-wrap gap-4">
-                        <a href="https://wa.me/601167770849" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-emerald-600/20 text-base transition-all flex items-center gap-2">
-                            <i data-lucide="message-square" class="w-5 h-5"></i>
-                            <span data-i18n="heroCTA1">تواصل معنا مباشر عبر الواتساب</span>
-                        </a>
-                        <a href="#universities" class="bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-white font-semibold px-8 py-4 rounded-xl text-base transition-all flex items-center gap-2 backdrop-blur-sm" data-i18n="heroCTA2">
-                            استكشف الجامعات
-                        </a>
-                    </div>
-                    <!-- Quick Stats -->
-                    <div class="grid grid-cols-3 gap-6 pt-12 mt-12 border-t border-slate-800">
-                        <div>
-                            <div class="text-3xl font-bold text-amber-400">+2500</div>
-                            <div class="text-xs text-slate-400 mt-1" data-i18n="stat1">طالب تم قبوله</div>
-                        </div>
-                        <div>
-                            <div class="text-3xl font-bold text-amber-400">+15</div>
-                            <div class="text-xs text-slate-400 mt-1" data-i18n="stat2">دولة حول العالم</div>
-                        </div>
-                        <div>
-                            <div class="text-3xl font-bold text-amber-400">+120</div>
-                            <div class="text-xs text-slate-400 mt-1" data-i18n="stat3">جامعة معتمدة</div>
-                        </div>
-                    </div>
-                </div>
+<style>
+.file .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.file .box{border-radius:20px;padding:30px}
+.file .box.s{background:var(--blue);color:#fff}
+.file .box.j{background:var(--accent);color:#1a0a05}
+.file ul{list-style:none;padding:0;margin:16px 0 0}
+.file li{display:flex;gap:12px;padding:9px 0;border-top:1px solid rgba(255,255,255,.22)}
+.file .j li{border-top-color:rgba(0,0,0,.14)}
+.file li::before{content:"✓";font-weight:700;flex:none}
+.file h3{font-size:24px}
+@media(max-width:760px){.file .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="file" id="file">
+<div class="wrap">
+<h2><span class="ar">ماذا يعني «ملف قوي»؟</span><span class="en">What makes a strong file?</span></h2>
+<p class="lead"><span class="ar">أكثر الطلبات تُرفض بسبب مستندات ناقصة أو خطاب عام لا يميّز صاحبه. هذا ما نبنيه معك:</span><span class="en">Many applications fail because of missing documents or a generic letter that says nothing about the applicant. This is what we build with you:</span></p>
+<div class="cols">
+<div class="box s"><h3><span class="ar">ملف الدراسة</span><span class="en">Study file</span></h3><ul id="studyL"></ul></div>
+<div class="box j"><h3><span class="ar">ملف الوظيفة</span><span class="en">Job file</span></h3><ul id="jobL"></ul></div>
+</div>
+</div>
+</section>
 
-                <!-- Hero Visual Card -->
-                <div class="lg:col-span-5">
-                    <div class="bg-slate-800/90 border border-slate-700/60 p-6 rounded-3xl shadow-2xl backdrop-blur-md relative">
-                        <div class="flex items-center gap-4 mb-6 pb-4 border-b border-slate-700">
-                            <div class="w-12 h-12 bg-amber-500/20 rounded-xl flex items-center justify-center text-amber-400">
-                                <i data-lucide="shield-check" class="w-6 h-6"></i>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-white">Scholar Link Ltd</h3>
-                                <p class="text-xs text-slate-400" data-i18n="cardSub">مؤسسة رسمية معتمدة للخدمات التعليمية</p>
-                            </div>
-                        </div>
-                        <div class="space-y-4">
-                            <div class="p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex items-center gap-4">
-                                <i data-lucide="file-check" class="w-6 h-6 text-emerald-400 flex-shrink-0"></i>
-                                <div>
-                                    <div class="text-sm font-semibold text-white" data-i18n="feature1Title">قبولات جامعية عالمية</div>
-                                    <div class="text-xs text-slate-400" data-i18n="feature1Desc">توفير رسائل القبول من جامعات موثوقة بريطانية، ماليزية وأوربية</div>
-                                </div>
-                            </div>
-                            <div class="p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex items-center gap-4">
-                                <i data-lucide="passport" class="w-6 h-6 text-amber-400 flex-shrink-0"></i>
-                                <div>
-                                    <div class="text-sm font-semibold text-white" data-i18n="feature2Title">إرشادات وتأشيرات الطلاب</div>
-                                    <div class="text-xs text-slate-400" data-i18n="feature2Desc">متابعة دقيقة لملفات الفيزا والسفارات المعتمدة</div>
-                                </div>
-                            </div>
-                            <div class="p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex items-center gap-4">
-                                <i data-lucide="award" class="w-6 h-6 text-sky-400 flex-shrink-0"></i>
-                                <div>
-                                    <div class="text-sm font-semibold text-white" data-i18n="feature3Title">معادل الشهادات والتوجيه</div>
-                                    <div class="text-xs text-slate-400" data-i18n="feature3Desc">مساعدة الطلاب في اختيار التخصص الملائم عالمياً</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<style>
+#process{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px;padding:0;list-style:none;counter-reset:s}
+.steps li{position:relative;padding-top:64px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:0;inset-inline-start:0;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700;font-size:20px}
+.steps li::after{content:"";position:absolute;top:23px;inset-inline-start:60px;inset-inline-end:-8px;height:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps p{color:var(--mute);margin:0}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li::after{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="process">
+<div class="wrap">
+<h2><span class="ar">كيف نعمل</span><span class="en">How it works</span></h2>
+<ol class="steps">
+<li><h3><span class="ar">استشارة أولية</span><span class="en">First consultation</span></h3><p><span class="ar">نتعرّف على مؤهلاتك وأهدافك وميزانيتك والوقت المتاح لك.</span><span class="en">We learn about your qualifications, goals, budget and timeline.</span></p></li>
+<li><h3><span class="ar">تقييم وخطة</span><span class="en">Assessment & plan</span></h3><p><span class="ar">نقترح البرامج أو الوظائف المناسبة ونحدد المستندات المطلوبة والرسوم بوضوح.</span><span class="en">We suggest suitable programmes or roles, list the documents needed and agree the fees clearly.</span></p></li>
+<li><h3><span class="ar">بناء الملف</span><span class="en">Build your file</span></h3><p><span class="ar">نكتب ونراجع سيرتك الذاتية وخطاباتك ونرتب مستنداتك حتى تصبح جاهزة.</span><span class="en">We write and review your CV and letters, and organise your documents until they are ready.</span></p></li>
+<li><h3><span class="ar">التقديم والمتابعة</span><span class="en">Apply & follow up</span></h3><p><span class="ar">نساعدك في التقديم ونتابع معك المواعيد والردود حتى النهاية.</span><span class="en">We help you submit and follow up on deadlines and replies until the end.</span></p></li>
+</ol>
+</div>
+</section>
 
-    <!-- ABOUT SECTION -->
-    <section id="about" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                <div class="relative">
-                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Global Education Scholars" class="rounded-3xl shadow-xl border border-slate-100 object-cover w-full h-[400px]">
-                    <div class="absolute -bottom-6 -right-6 bg-slate-900 text-white p-6 rounded-2xl shadow-2xl hidden sm:block border border-slate-800 max-w-xs">
-                        <i data-lucide="globe" class="w-8 h-8 text-amber-400 mb-2"></i>
-                        <p class="text-sm font-bold" data-i18n="aboutCardText">خبرة في توجيه الطلاب للجامعات الحكومية والخاصة حول العالم</p>
-                    </div>
-                </div>
-                <div>
-                    <span class="text-amber-600 font-bold text-sm uppercase tracking-wider" data-i18n="aboutSubtitle">من نحن</span>
-                    <h2 class="text-3xl font-extrabold text-slate-900 mt-2 mb-6">Scholar Link Ltd</h2>
-                    <p class="text-slate-600 leading-relaxed mb-6" data-i18n="aboutDesc1">
-                        نحن شركة Scholar Link Ltd المتخصصة في الاستشارات التعليمية وتأمين القبولات الجامعية والتأشيرات الدراسية عبر الشبكة العالمية للجامعات المعتمدة (في ماليزيا، المملكة المتحدة، أمريكا، كندا، تركيا، وغيرها).
-                    </p>
-                    <p class="text-slate-600 leading-relaxed mb-8" data-i18n="aboutDesc2">
-                        نركز على تسهيل كافة الإجراءات الأكاديمية بدءاً من تجهيز الأوراق وحتى استلام القبول واستخراج الفيزا الدراسية بنجاح للطلاب من جميع الجنسيات.
-                    </p>
-                    <div class="grid grid-cols-2 gap-4 border-t border-slate-100 pt-6">
-                        <div class="flex items-center gap-3">
-                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500"></i>
-                            <span class="font-semibold text-slate-800 text-sm" data-i18n="aboutFeat1">شراكات جامعية متعددة</span>
-                        </div>
-                        <div class="flex items-center gap-3">
-                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500"></i>
-                            <span class="font-semibold text-slate-800 text-sm" data-i18n="aboutFeat2">دعم ومتابعة لمستندات الفيزا</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<style>
+.why .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:28px}
+.why b{display:block;font-size:19px;margin-bottom:6px;color:var(--blue)}
+:root[data-theme=dark] .why b{color:#9aa4ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .why b{color:#9aa4ff}}
+.why p{color:var(--mute);margin:0}
+@media(max-width:860px){.why .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.why .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="why">
+<div class="wrap">
+<h2><span class="ar">لماذا Scholar Link؟</span><span class="en">Why Scholar Link?</span></h2>
+<div class="grid">
+<div><b><span class="ar">مستشار واحد لملفك</span><span class="en">One adviser for your file</span></b><p><span class="ar">شخص واحد يعرف حالتك ويتابعها من البداية حتى النهاية.</span><span class="en">One person who knows your case and follows it from start to finish.</span></p></div>
+<div><b><span class="ar">نصيحة صادقة</span><span class="en">Honest advice</span></b><p><span class="ar">نخبرك بفرصك الحقيقية ونقترح البدائل بدلاً من الوعود.</span><span class="en">We tell you your real chances and suggest alternatives instead of making promises.</span></p></div>
+<div><b><span class="ar">رسوم واضحة</span><span class="en">Clear fees</span></b><p><span class="ar">تعرف التكلفة قبل أن نبدأ، دون رسوم مخفية.</span><span class="en">You know the cost before we start, with no hidden charges.</span></p></div>
+<div><b><span class="ar">بالعربية والإنجليزية</span><span class="en">Arabic & English</span></b><p><span class="ar">نتواصل معك بلغتك ونكتب مستنداتك بالإنجليزية الاحترافية.</span><span class="en">We speak your language and write your documents in professional English.</span></p></div>
+</div>
+<!-- Add real student/client testimonials here (with their permission), plus your company registration number and office address. -->
+</div>
+</section>
 
-    <!-- SERVICES SECTION -->
-    <section id="services" class="py-20 bg-slate-50 border-y border-slate-200/60">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-amber-600 font-bold text-sm uppercase tracking-wider" data-i18n="servicesSubtitle">خدماتنا الأكاديمية</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2" data-i18n="servicesTitle">خدماتنا للطلاب حول العالم</h2>
-            </div>
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Service 1 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200/80 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center text-amber-600 mb-6">
-                        <i data-lucide="graduation-cap" class="w-7 h-7"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="srv1Title">القبولات الجامعية</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed" data-i18n="srv1Desc">تأمين قبولات في أرقى الجامعات العالمية الحكومية والخاصة (بكالوريوس، ماجستير، دكتوراه).</p>
-                </div>
-                <!-- Service 2 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200/80 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-sky-500/10 rounded-xl flex items-center justify-center text-sky-600 mb-6">
-                        <i data-lucide="passport" class="w-7 h-7"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="srv2Title">معاملات الفيزا والتأشيرات</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed" data-i18n="srv2Desc">متابعة كاملة لملفات التأشيرة الدراسية وتجهيز متطلبات السفارات والهيئات التعليمية الرسمية.</p>
-                </div>
-                <!-- Service 3 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200/80 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-emerald-500/10 rounded-xl flex items-center justify-center text-emerald-600 mb-6">
-                        <i data-lucide="languages" class="w-7 h-7"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="srv3Title">معاهد اللغات والدورات</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed" data-i18n="srv3Desc">التسجيل في المعاهد المعتمدة دولياً لتجهيز الطلاب لاختبارات الأيلتس (IELTS) والتوفل (TOEFL).</p>
-                </div>
-                <!-- Service 4 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200/80 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-600 mb-6">
-                        <i data-lucide="compass" class="w-7 h-7"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="srv4Title">الإرشاد الأكاديمي</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed" data-i18n="srv4Desc">توجيه الطلاب نحو أحدث التخصصات المطلوبة عالمياً ومساعدتهم في اختيار الوجهة الأنسب.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<style>
+#faq{background:var(--soft)}
+#faq .list{max-width:860px;margin-top:24px}
+details{background:var(--bg);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+summary{cursor:pointer;padding:18px 22px;font-weight:600;font-size:17px;min-height:44px;list-style-position:inside}
+details p{padding:0 22px 18px;margin:0;color:var(--mute)}
+</style>
+<section id="faq">
+<div class="wrap">
+<h2><span class="ar">الأسئلة الشائعة</span><span class="en">Frequently asked questions</span></h2>
+<div class="list">
+<details><summary><span class="ar">هل تضمنون القبول أو التأشيرة أو الوظيفة؟</span><span class="en">Do you guarantee admission, a visa or a job?</span></summary><p><span class="ar">لا. القرار النهائي بيد الجامعة أو السفارة أو جهة التوظيف. دورنا أن نجعل ملفك في أقوى صورة ممكنة ونرفع فرصك، وأن نكون صادقين معك في كل خطوة.</span><span class="en">No. The final decision belongs to the university, embassy or employer. Our job is to make your file as strong as possible, raise your chances, and be honest with you at every step.</span></p></details>
+<details><summary><span class="ar">هل تساعدون من يريد العمل وليس الدراسة؟</span><span class="en">Do you help people applying for jobs, not just study?</span></summary><p><span class="ar">نعم. نجهّز سيرة ذاتية متوافقة مع أنظمة الفرز الآلي (ATS)، ورسالة تغطية لكل وظيفة، وملف LinkedIn، ونحضّرك للمقابلة.</span><span class="en">Yes. We prepare an ATS-friendly CV, a cover letter for each role and a LinkedIn profile, and we prepare you for interviews.</span></p></details>
+<details><summary><span class="ar">كم تكلف الخدمة؟</span><span class="en">How much does it cost?</span></summary><p><span class="ar">تعتمد الرسوم على الخدمات التي تحتاجها. نحددها بوضوح ونتفق عليها قبل البدء.</span><span class="en">Fees depend on the services you need. We set them out clearly and agree them with you before we start.</span></p></details>
+<details><summary><span class="ar">كم من الوقت يستغرق بناء الملف؟</span><span class="en">How long does it take to build my file?</span></summary><p><span class="ar">يعتمد ذلك على حالتك وجاهزية مستنداتك. نعطيك جدولاً زمنياً واضحاً في الاستشارة الأولى، مع مراعاة مواعيد التقديم.</span><span class="en">It depends on your situation and how ready your documents are. You get a clear timeline in the first consultation, planned around application deadlines.</span></p></details>
+<details><summary><span class="ar">هل يمكن أن يتم كل شيء عن بُعد؟</span><span class="en">Can everything be done remotely?</span></summary><p><span class="ar">نعم، نعمل مع عملائنا عبر واتساب وتيليجرام والبريد الإلكتروني أينما كانوا.</span><span class="en">Yes. We work with clients by WhatsApp, Telegram and email wherever they are.</span></p></details>
+<details><summary><span class="ar">ما الدول التي تغطونها؟</span><span class="en">Which countries do you cover?</span></summary><p><span class="ar">ماليزيا ودول العالم. نساعدك على اختيار البلد الأنسب لتخصصك وميزانيتك.</span><span class="en">Malaysia and worldwide. We help you choose the country that best fits your field and budget.</span></p></details>
+</div>
+</div>
+</section>
 
-    <!-- UNIVERSITIES SHOWCASE SECTION -->
-    <section id="universities" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
-                <div>
-                    <span class="text-amber-600 font-bold text-sm uppercase tracking-wider" data-i18n="uniSubtitle">الوجهات والجامعات</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2" data-i18n="uniTitle">جامعات موصى بها حول العالم</h2>
-                </div>
-                <p class="text-slate-500 text-sm max-w-md mt-4 md:mt-0" data-i18n="uniDesc">
-                    اضغط على أي جامعة للتعرف على نبذة تفصيلية عنها والتخصصات المتاحة بها.
-                </p>
-            </div>
+<style>
+#contact{background:var(--blue);color:#fff}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;max-width:680px}
+.ways{list-style:none;padding:0;margin:24px 0 0}
+.ways li{padding:12px 0;border-top:1px solid rgba(255,255,255,.22);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ways a{font-weight:600}
+</style>
+<section id="contact">
+<div class="wrap">
+<div>
+<h2><span class="ar">ابدأ باستشارة</span><span class="en">Start with a consultation</span></h2>
+<p><span class="ar">تواصل معنا مباشرة عبر واتساب أو إحدى قنواتنا الرسمية، وسيرد عليك أحد مستشارينا.</span><span class="en">Reach out directly on WhatsApp or any of our official channels and one of our advisers will reply.</span></p>
+<div style="margin-top:20px">
+<a class="btn pri" href="https://wa.me/601167770849" target="_blank" rel="noopener"><span class="ar">تواصل معنا عبر واتساب</span><span class="en">Message us on WhatsApp</span></a>
+</div>
+<ul class="ways">
+<li><span>WhatsApp</span><a href="https://wa.me/601167770849" dir="ltr">+60 11-6777 0849</a></li>
+<li><span><span class="ar">البريد الإلكتروني</span><span class="en">Email</span></span><a href="mailto:info@scholarlinkltd.com">info@scholarlinkltd.com</a></li>
+<li><span>Telegram</span><a href="https://t.me/ScholarLink" dir="ltr">@ScholarLink</a></li>
+<li><span>Instagram</span><a href="https://www.instagram.com/ScholarLinkLtd" dir="ltr">@ScholarLinkLtd</a></li>
+<li><span>Facebook</span><a href="https://www.facebook.com/ScholarLinkLtd" dir="ltr">Scholar Link Ltd</a></li>
+</ul>
+</div>
+</div>
+</section>
 
-            <!-- Universities Grid -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- University 1 (UM Malaysia) -->
-                <div onclick="openUniModal('um')" class="cursor-pointer bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 hover:shadow-xl transition-all transform hover:-translate-y-1 group">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?auto=format&fit=crop&w=600&q=80" alt="Universiti Malaya" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-slate-900/80 text-amber-400 text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">🇲🇾 Malaysia</span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-bold text-amber-600 bg-amber-100 px-2.5 py-1 rounded-full" data-i18n="uniGov">حكومية</span>
-                            <span class="text-xs font-semibold text-slate-500">QS #60</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-2">Universiti Malaya (UM)</h3>
-                        <p class="text-xs text-slate-500 flex items-center gap-1 mb-4">
-                            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Kuala Lumpur
-                        </p>
-                        <p class="text-slate-600 text-sm mb-4 line-clamp-2" data-i18n="umShort">أعرق وأعلى جامعة تصنيفاً في ماليزيا للطب والهندسة والعلوم.</p>
-                        <div class="inline-flex items-center gap-1 text-sm font-bold text-amber-600 group-hover:underline">
-                            <span data-i18n="viewDetails">اضغط لرؤية التفاصيل</span>
-                            <i data-lucide="chevron-left" class="w-4 h-4 uni-arrow"></i>
-                        </div>
-                    </div>
-                </div>
+<style>
+footer{background:#0b1240;color:#c9cdf0;padding:32px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<footer>
+<div class="wrap">
+<span>© 2026 Scholar Link Ltd. <span class="ar">جميع الحقوق محفوظة.</span><span class="en">All rights reserved.</span></span>
+<span><span class="ar">نطاق الخدمة: ماليزيا ودول العالم</span><span class="en">Service area: Malaysia and worldwide</span></span>
+</div>
+</footer>
 
-                <!-- University 2 (APU Malaysia) -->
-                <div onclick="openUniModal('apu')" class="cursor-pointer bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 hover:shadow-xl transition-all transform hover:-translate-y-1 group">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=600&q=80" alt="APU University" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-slate-900/80 text-amber-400 text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">🇲🇾 Malaysia</span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-bold text-sky-600 bg-sky-100 px-2.5 py-1 rounded-full" data-i18n="uniPvt">خاصة</span>
-                            <span class="text-xs font-semibold text-slate-500">Tech & IT</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-2">APU University</h3>
-                        <p class="text-xs text-slate-500 flex items-center gap-1 mb-4">
-                            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Technology Park Malaysia
-                        </p>
-                        <p class="text-slate-600 text-sm mb-4 line-clamp-2" data-i18n="apuShort">الرائدة عالمياً في البرمجة والذكاء الاصطناعي والأمن السيبراني.</p>
-                        <div class="inline-flex items-center gap-1 text-sm font-bold text-amber-600 group-hover:underline">
-                            <span data-i18n="viewDetails">اضغط لرؤية التفاصيل</span>
-                            <i data-lucide="chevron-left" class="w-4 h-4 uni-arrow"></i>
-                        </div>
-                    </div>
-                </div>
+<script>
+{
+const S=[
+{i:'M6 8h20v14H13l-5 4v-4H6z',ar:['استشارة دراسية ومهنية','جلسة فردية نفهم فيها مؤهلاتك وأهدافك وميزانيتك، ثم نضع لك خطة واضحة: البلد والمستوى والتخصص.'],en:['Study & career consultation','A one-to-one session on your qualifications, goals and budget, ending with a clear plan: country, level and field.']},
+{i:'M5 9l11-5 11 5-11 5zM9 12v6c4 3 10 3 14 0v-6',ar:['اختيار البرامج والدورات','بكالوريوس وماجستير ودكتوراه وسنة تأسيسية ودورات مهنية قصيرة تناسب ملفك وطموحك.'],en:['Course & programme selection','Bachelor, master, PhD, foundation and short professional courses matched to your profile and ambitions.']},
+{i:'M9 4h11l5 5v19H9zM13 14h8M13 18h8M13 22h5',ar:['ملف الدراسة','خطاب الغرض (SOP)، وسيرة ذاتية أكاديمية، وتوجيه لخطابات التوصية، وقائمة مستندات مراجعة.'],en:['Study application file','Statement of purpose, academic CV, guidance on recommendation letters and a checked document list.']},
+{i:'M5 11h22v15H5zM12 11V7h8v4M5 17h22',ar:['ملف الوظيفة','سيرة ذاتية متوافقة مع أنظمة ATS، ورسالة تغطية مخصصة، وملف LinkedIn، وتحضير للمقابلات.'],en:['Job application file','ATS-friendly CV, tailored cover letter, LinkedIn profile and interview preparation.']},
+{i:'M16 4a12 12 0 100 24 12 12 0 000-24zM4 16h24M16 4c-5 6-5 18 0 24M16 4c5 6 5 18 0 24',ar:['دورات اللغة والاختبارات','التسجيل في دورات اللغة الإنجليزية وغيرها، وإرشاد للتحضير لاختبارات IELTS وTOEFL وPTE.'],en:['Language courses & tests','Registration for English and other language courses, plus guidance for IELTS, TOEFL and PTE.']},
+{i:'M8 4h16v24H8zM12 10h8M16 15a3 3 0 100 6 3 3 0 000-6',ar:['التأشيرة ومعادلة الشهادات','نساعدك في تجهيز مستندات التأشيرة ومراجعتها، وفي إجراءات معادلة الشهادات وترجمتها وتصديقها.'],en:['Visa documents & equivalency','Help preparing and checking visa documents, and with certificate equivalency, translation and attestation.']}
+];
+document.getElementById('svc').innerHTML=S.map(s=>`<article><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${s.i}"/></svg></div><h3><span class="ar">${s.ar[0]}</span><span class="en">${s.en[0]}</span></h3><p><span class="ar">${s.ar[1]}</span><span class="en">${s.en[1]}</span></p></article>`).join('');
+const L=(a)=>a.map(x=>`<li><span><span class="ar">${x[0]}</span><span class="en">${x[1]}</span></span></li>`).join('');
+document.getElementById('studyL').innerHTML=L([
+['سيرة ذاتية أكاديمية واضحة','A clear academic CV'],
+['خطاب غرض شخصي ومقنع (SOP)','A personal, convincing statement of purpose'],
+['خطابات توصية قوية','Strong recommendation letters'],
+['شهادات وكشوف درجات مترجمة ومصدقة','Translated and attested certificates and transcripts'],
+['شهادة لغة (IELTS / TOEFL / PTE)','A language certificate (IELTS / TOEFL / PTE)'],
+['مقترح بحثي أو ملف أعمال لطلاب الدراسات العليا','A research proposal or portfolio for postgraduate study']]);
+document.getElementById('jobL').innerHTML=L([
+['سيرة ذاتية متوافقة مع أنظمة ATS','An ATS-friendly CV'],
+['رسالة تغطية مخصصة لكل وظيفة','A cover letter tailored to each job'],
+['ملف LinkedIn احترافي','A professional LinkedIn profile'],
+['شهادات الخبرة والمؤهلات مرتبة','Organised experience letters and qualifications'],
+['ملف أعمال (Portfolio) عند الحاجة','A portfolio of work where needed'],
+['تحضير للمقابلة وأسئلتها الشائعة','Preparation for interviews and common questions']]);
 
-                <!-- University 3 (Univ of Manchester UK) -->
-                <div onclick="openUniModal('manchester')" class="cursor-pointer bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 hover:shadow-xl transition-all transform hover:-translate-y-1 group">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80" alt="Univ of Manchester" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-slate-900/80 text-amber-400 text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">🇬🇧 UK</span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-bold text-purple-600 bg-purple-100 px-2.5 py-1 rounded-full">Russell Group</span>
-                            <span class="text-xs font-semibold text-slate-500">QS #32</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-2">University of Manchester</h3>
-                        <p class="text-xs text-slate-500 flex items-center gap-1 mb-4">
-                            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Manchester, United Kingdom
-                        </p>
-                        <p class="text-slate-600 text-sm mb-4 line-clamp-2" data-i18n="manchesterShort">إحدى أضخم الجامعات البريطانية المرموقة لإدارة الأعمال والابتكار.</p>
-                        <div class="inline-flex items-center gap-1 text-sm font-bold text-amber-600 group-hover:underline">
-                            <span data-i18n="viewDetails">اضغط لرؤية التفاصيل</span>
-                            <i data-lucide="chevron-left" class="w-4 h-4 uni-arrow"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- University 4 (UTM Malaysia) -->
-                <div onclick="openUniModal('utm')" class="cursor-pointer bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 hover:shadow-xl transition-all transform hover:-translate-y-1 group">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1592280771190-3e2e4d571952?auto=format&fit=crop&w=600&q=80" alt="UTM" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-slate-900/80 text-amber-400 text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">🇲🇾 Malaysia</span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-bold text-amber-600 bg-amber-100 px-2.5 py-1 rounded-full" data-i18n="uniGov">حكومية</span>
-                            <span class="text-xs font-semibold text-slate-500">Top Engineering</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-2">UTM Malaysia</h3>
-                        <p class="text-xs text-slate-500 flex items-center gap-1 mb-4">
-                            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Johor / Kuala Lumpur
-                        </p>
-                        <p class="text-slate-600 text-sm mb-4 line-clamp-2" data-i18n="utmShort">الجامعة الهندسية والتكنولوجية الأولى بالمنطقة.</p>
-                        <div class="inline-flex items-center gap-1 text-sm font-bold text-amber-600 group-hover:underline">
-                            <span data-i18n="viewDetails">اضغط لرؤية التفاصيل</span>
-                            <i data-lucide="chevron-left" class="w-4 h-4 uni-arrow"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- University 5 (Istanbul Aydin Turkey) -->
-                <div onclick="openUniModal('aydin')" class="cursor-pointer bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 hover:shadow-xl transition-all transform hover:-translate-y-1 group">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=600&q=80" alt="Istanbul Aydin" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-slate-900/80 text-amber-400 text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">🇹🇷 Turkey</span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-bold text-rose-600 bg-rose-100 px-2.5 py-1 rounded-full">الطب والهندسة</span>
-                            <span class="text-xs font-semibold text-slate-500">Top Turkish</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-2">Istanbul Aydin University</h3>
-                        <p class="text-xs text-slate-500 flex items-center gap-1 mb-4">
-                            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Istanbul, Turkey
-                        </p>
-                        <p class="text-slate-600 text-sm mb-4 line-clamp-2" data-i18n="aydinShort">جامعة تركية متميزة تدعم التدريس باللغة الإنجليزية في قلب إسطنبول.</p>
-                        <div class="inline-flex items-center gap-1 text-sm font-bold text-amber-600 group-hover:underline">
-                            <span data-i18n="viewDetails">اضغط لرؤية التفاصيل</span>
-                            <i data-lucide="chevron-left" class="w-4 h-4 uni-arrow"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- University 6 (Taylor's Malaysia) -->
-                <div onclick="openUniModal('taylor')" class="cursor-pointer bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 hover:shadow-xl transition-all transform hover:-translate-y-1 group">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="Taylor's University" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-slate-900/80 text-amber-400 text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">🇲🇾 Malaysia</span>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-bold text-sky-600 bg-sky-100 px-2.5 py-1 rounded-full" data-i18n="uniPvt">خاصة</span>
-                            <span class="text-xs font-semibold text-slate-500">QS #284</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-2">Taylor's University</h3>
-                        <p class="text-xs text-slate-500 flex items-center gap-1 mb-4">
-                            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Subang Jaya, Malaysia
-                        </p>
-                        <p class="text-slate-600 text-sm mb-4 line-clamp-2" data-i18n="taylorShort">الجامعة الخاصة الأولى في جنوب شرق آسيا لإدارة الأعمال والضيافة.</p>
-                        <div class="inline-flex items-center gap-1 text-sm font-bold text-amber-600 group-hover:underline">
-                            <span data-i18n="viewDetails">اضغط لرؤية التفاصيل</span>
-                            <i data-lucide="chevron-left" class="w-4 h-4 uni-arrow"></i>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- DYNAMIC UNIVERSITY DETAILS MODAL -->
-    <div id="uniDetailsModal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-slate-950/80 backdrop-blur-md p-4 transition-all">
-        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative border border-slate-200">
-            <!-- Modal Header / Image -->
-            <div class="relative h-56 w-full">
-                <img id="modalUniImg" src="" alt="University" class="w-full h-full object-cover">
-                <button onclick="closeUniModal()" class="absolute top-4 right-4 bg-slate-900/80 hover:bg-slate-900 text-white rounded-full p-2 transition-colors">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-                <span id="modalUniCountry" class="absolute bottom-4 right-4 bg-amber-500 text-slate-950 font-black text-xs px-3 py-1.5 rounded-full"></span>
-            </div>
-            
-            <!-- Modal Body -->
-            <div class="p-8">
-                <div class="flex items-center justify-between mb-2">
-                    <h2 id="modalUniTitle" class="text-2xl font-extrabold text-slate-900"></h2>
-                    <span id="modalUniRank" class="text-xs font-bold bg-slate-100 text-slate-700 px-3 py-1 rounded-full"></span>
-                </div>
-                <p id="modalUniLocation" class="text-xs text-slate-500 flex items-center gap-1 mb-6">
-                    <i data-lucide="map-pin" class="w-4 h-4 text-amber-500"></i> <span id="modalUniLocText"></span>
-                </p>
-
-                <div class="mb-6">
-                    <h3 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-2" data-i18n="overviewTitle">نبذة عن الجامعة</h3>
-                    <p id="modalUniDesc" class="text-slate-600 text-sm leading-relaxed"></p>
-                </div>
-
-                <div class="grid grid-cols-2 gap-4 mb-8">
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
-                        <span class="text-xs text-slate-400 block mb-1" data-i18n="degreesLabel">المراحل المتاحة</span>
-                        <span id="modalUniDegrees" class="font-bold text-slate-800 text-sm"></span>
-                    </div>
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
-                        <span class="text-xs text-slate-400 block mb-1" data-i18n="topMajorsLabel">أبرز التخصصات</span>
-                        <span id="modalUniMajors" class="font-bold text-slate-800 text-sm"></span>
-                    </div>
-                </div>
-
-                <div class="flex gap-4">
-                    <a href="https://wa.me/601167770849" target="_blank" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl shadow-lg flex items-center justify-center gap-2 text-sm transition-all">
-                        <i data-lucide="message-circle" class="w-4 h-4"></i>
-                        <span data-i18n="applyUniWhatsApp">قدم الآن عبر الواتساب</span>
-                    </a>
-                    <button onclick="closeUniModal()" class="px-6 py-3.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-sm transition-all" data-i18n="closeModal">إغلاق</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- STEP BY STEP PROCESS SECTION -->
-    <section id="process" class="py-20 bg-slate-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-amber-400 font-bold text-sm uppercase tracking-wider" data-i18n="procSubtitle">خطوات التسجيل</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 text-white" data-i18n="procTitle">كيف تبدأ مع Scholar Link Ltd؟</h2>
-            </div>
-
-            <div class="grid md:grid-cols-4 gap-8 relative">
-                <!-- Step 1 -->
-                <div class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700/60 relative">
-                    <div class="w-10 h-10 bg-amber-500 text-slate-950 font-black rounded-xl flex items-center justify-center text-lg mb-4">1</div>
-                    <h3 class="font-bold text-lg mb-2 text-white" data-i18n="step1Title">التواصل الأولي</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="step1Desc">تحديد الوجهة والتخصص المناسب مع مسؤول القبولات عبر الواتساب أو الإيميل.</p>
-                </div>
-                <!-- Step 2 -->
-                <div class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700/60 relative">
-                    <div class="w-10 h-10 bg-amber-500 text-slate-950 font-black rounded-xl flex items-center justify-center text-lg mb-4">2</div>
-                    <h3 class="font-bold text-lg mb-2 text-white" data-i18n="step2Title">تجهيز وثائق التقديم</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="step2Desc">فحص وترجمة الشهادات وتوفير كافة متطلبات الجامعة المختارة.</p>
-                </div>
-                <!-- Step 3 -->
-                <div class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700/60 relative">
-                    <div class="w-10 h-10 bg-amber-500 text-slate-950 font-black rounded-xl flex items-center justify-center text-lg mb-4">3</div>
-                    <h3 class="font-bold text-lg mb-2 text-white" data-i18n="step3Title">إصدار القبول الرسمي</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="step3Desc">متابعة ملفك لدى الجامعة حتى الحصول على خطاب القبول النهائي (Offer Letter).</p>
-                </div>
-                <!-- Step 4 -->
-                <div class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700/60 relative">
-                    <div class="w-10 h-10 bg-amber-500 text-slate-950 font-black rounded-xl flex items-center justify-center text-lg mb-4">4</div>
-                    <h3 class="font-bold text-lg mb-2 text-white" data-i18n="step4Title">إجراءات الفيزا</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="step4Desc">توجيه الطالب خطوة بخطوة للحصول على التأشيرة الدراسية بكل يسر.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="py-20 bg-slate-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-slate-900 text-white rounded-3xl shadow-2xl p-8 lg:p-14 border border-slate-800 text-center relative overflow-hidden">
-                <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(212,175,55,0.15),transparent_70%)]"></div>
-                
-                <div class="relative z-10 max-w-3xl mx-auto">
-                    <span class="text-amber-400 font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 inline-block mb-4" data-i18n="contactBadge">تواصل مباشر وسريع</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4" data-i18n="socialContactTitle">تواصل معنا عبر منصات التواصل الاجتماعي</h2>
-                    <p class="text-slate-300 text-base leading-relaxed mb-10" data-i18n="socialContactDesc">
-                        مستشارو Scholar Link Ltd جاهزون للرد على كافة استفساراتكم حول القبولات والفيزا الدراسية مباشرة عبر المنصة الأنسب لكم.
-                    </p>
-
-                    <!-- Social Networks Grid -->
-                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 lg:gap-6 mb-10 text-right">
-                        
-                        <!-- WhatsApp -->
-                        <a href="https://wa.me/601167770849" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-800/80 hover:bg-emerald-600/20 border border-slate-700/80 hover:border-emerald-500/50 transition-all duration-300 group">
-                            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                                <i data-lucide="message-circle" class="w-6 h-6"></i>
-                            </div>
-                            <div class="overflow-hidden">
-                                <div class="text-xs text-slate-400" data-i18n="socialWa">واتساب المباشر</div>
-                                <div class="font-bold text-white text-sm dir-ltr text-right truncate">+60 11-6777 0849</div>
-                            </div>
-                        </a>
-
-                        <!-- Telegram -->
-                        <a href="https://t.me/scholarlink" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-800/80 hover:bg-sky-600/20 border border-slate-700/80 hover:border-sky-500/50 transition-all duration-300 group">
-                            <div class="w-12 h-12 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                                <i data-lucide="send" class="w-6 h-6"></i>
-                            </div>
-                            <div class="overflow-hidden">
-                                <div class="text-xs text-slate-400" data-i18n="socialTg">تليجرام</div>
-                                <div class="font-bold text-white text-sm truncate">@ScholarLink</div>
-                            </div>
-                        </a>
-
-                        <!-- Email -->
-                        <a href="mailto:info@scholarlinkltd.com" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-800/80 hover:bg-amber-600/20 border border-slate-700/80 hover:border-amber-500/50 transition-all duration-300 group">
-                            <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                                <i data-lucide="mail" class="w-6 h-6"></i>
-                            </div>
-                            <div class="overflow-hidden">
-                                <div class="text-xs text-slate-400" data-i18n="socialMail">البريد الإلكتروني</div>
-                                <div class="font-bold text-white text-xs sm:text-sm truncate">info@scholarlinkltd.com</div>
-                            </div>
-                        </a>
-
-                        <!-- Instagram -->
-                        <a href="https://instagram.com" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-800/80 hover:bg-pink-600/20 border border-slate-700/80 hover:border-pink-500/50 transition-all duration-300 group">
-                            <div class="w-12 h-12 rounded-xl bg-pink-500/20 text-pink-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                                <i data-lucide="instagram" class="w-6 h-6"></i>
-                            </div>
-                            <div class="overflow-hidden">
-                                <div class="text-xs text-slate-400" data-i18n="socialIg">إنستغرام</div>
-                                <div class="font-bold text-white text-sm truncate">@ScholarLinkLtd</div>
-                            </div>
-                        </a>
-
-                        <!-- Facebook -->
-                        <a href="https://facebook.com" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-800/80 hover:bg-blue-600/20 border border-slate-700/80 hover:border-blue-500/50 transition-all duration-300 group">
-                            <div class="w-12 h-12 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                                <i data-lucide="facebook" class="w-6 h-6"></i>
-                            </div>
-                            <div class="overflow-hidden">
-                                <div class="text-xs text-slate-400" data-i18n="socialFb">فيسبوك</div>
-                                <div class="font-bold text-white text-sm truncate">Scholar Link Ltd</div>
-                            </div>
-                        </a>
-
-                        <!-- Location -->
-                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-800/80 border border-slate-700/80">
-                            <div class="w-12 h-12 rounded-xl bg-slate-700 text-amber-400 flex items-center justify-center shrink-0">
-                                <i data-lucide="globe-2" class="w-6 h-6"></i>
-                            </div>
-                            <div class="overflow-hidden">
-                                <div class="text-xs text-slate-400" data-i18n="socialLoc">نطاق الخدمات</div>
-                                <div class="font-bold text-white text-xs sm:text-sm truncate" data-i18n="socialLocVal">ماليزيا وحول العالم</div>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <a href="https://wa.me/601167770849" target="_blank" class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-extrabold px-8 py-4 rounded-2xl shadow-xl shadow-emerald-600/25 transition-all transform hover:-translate-y-0.5 text-base">
-                        <i data-lucide="message-circle" class="w-5 h-5"></i>
-                        <span data-i18n="ctaDirectWa">مراسلة فورية عبر الواتساب</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FLOATING WHATSAPP BUTTON -->
-    <a href="https://wa.me/601167770849" target="_blank" class="fixed bottom-6 right-6 z-40 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-all transform hover:scale-110">
-        <i data-lucide="message-circle" class="w-7 h-7"></i>
-    </a>
-
-    <!-- FOOTER -->
-    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div class="flex items-center gap-3">
-                <div class="w-8 h-8 bg-amber-500 rounded-lg flex items-center justify-center text-slate-950 font-bold">S</div>
-                <span class="text-sm font-bold text-white">SCHOLAR LINK LTD</span>
-            </div>
-            <p class="text-xs text-slate-500" data-i18n="copyright">
-                © 2026 Scholar Link Ltd. جميع الحقوق محفوظة.
-            </p>
-        </div>
-    </footer>
-
-    <!-- TRANSLATION & MODAL DATA -->
-    <script>
-        const translations = {
-            ar: {
-                logoSub: "خدمات القبولات الجامعية العالمية",
-                navAbout: "عن الشركة",
-                navServices: "خدماتنا",
-                navUniversities: "الجامعات حول العالم",
-                navProcess: "خطوات التقديم",
-                navContact: "تواصل معنا",
-                navCTA: "تواصل عبر الواتساب",
-                heroBadge: "بوابتك الموثوقة للدراسة في أضخم جامعات العالم",
-                heroTitle1: "حقق حلمك الأكاديمي مع",
-                heroDescription: "نقدم خدمات القبولات الجامعية المضمونة، واستشارات التأشيرات الدراسية في ماليزيا، بريطانيا، أمريكا، كندا، أستراليا، تركيا ومختلف دول العالم بكل احترافية.",
-                heroCTA1: "تواصل معنا مباشر عبر الواتساب",
-                heroCTA2: "استكشف الجامعات",
-                stat1: "طالب تم قبوله",
-                stat2: "دولة حول العالم",
-                stat3: "جامعة معتمدة",
-                cardSub: "مؤسسة رسمية معتمدة للخدمات التعليمية",
-                feature1Title: "قبولات جامعية عالمية",
-                feature1Desc: "توفير رسائل القبول من جامعات موثوقة بريطانية، ماليزية وأوربية",
-                feature2Title: "إرشادات وتأشيرات الطلاب",
-                feature2Desc: "متابعة دقيقة لملفات الفيزا والسفارات المعتمدة",
-                feature3Title: "معادلة الشهادات والتوجيه",
-                feature3Desc: "مساعدة الطلاب في اختيار التخصص الملائم عالمياً",
-                aboutSubtitle: "من نحن",
-                aboutDesc1: "نحن شركة Scholar Link Ltd المتخصصة في الاستشارات التعليمية وتأمين القبولات الجامعية والتأشيرات الدراسية عبر الشبكة العالمية للجامعات المعتمدة (في ماليزيا، المملكة المتحدة، أمريكا، كندا، تركيا، وغيرها).",
-                aboutDesc2: "نركز على تسهيل كافة الإجراءات الأكاديمية بدءاً من تجهيز الأوراق وحتى استلام القبول واستخراج الفيزا الدراسية بنجاح للطلاب من جميع الجنسيات.",
-                aboutFeat1: "شراكات جامعية متعددة",
-                aboutFeat2: "دعم ومتابعة لمستندات الفيزا",
-                aboutCardText: "خبرة في توجيه الطلاب للجامعات الحكومية والخاصة حول العالم",
-                servicesSubtitle: "خدماتنا الأكاديمية",
-                servicesTitle: "خدماتنا للطلاب حول العالم",
-                srv1Title: "القبولات الجامعية",
-                srv1Desc: "تأمين قبولات في أرقى الجامعات العالمية الحكومية والخاصة (بكالوريوس، ماجستير، دكتوراه).",
-                srv2Title: "معاملات الفيزا والتأشيرات",
-                srv2Desc: "متابعة كاملة لملفات التأشيرة الدراسية وتجهيز متطلبات السفارات والهيئات التعليمية الرسمية.",
-                srv3Title: "معاهد اللغات والدورات",
-                srv3Desc: "التسجيل في المعاهد المعتمدة دولياً لتجهيز الطلاب لاختبارات الأيلتس (IELTS) والتوفل (TOEFL).",
-                srv4Title: "الإرشاد الأكاديمي",
-                srv4Desc: "توجيه الطلاب نحو أحدث التخصصات المطلوبة عالمياً ومساعدتهم في اختيار الوجهة الأنسب.",
-                uniSubtitle: "الوجهات والجامعات",
-                uniTitle: "جامعات موصى بها حول العالم",
-                uniDesc: "اضغط على أي جامعة للتعرف على نبذة تفصيلية عنها والتخصصات المتاحة بها.",
-                uniGov: "حكومية",
-                uniPvt: "خاصة",
-                viewDetails: "اضغط لرؤية التفاصيل",
-                umShort: "أعرق وأعلى جامعة تصنيفاً في ماليزيا للطب والهندسة والعلوم.",
-                apuShort: "الرائدة عالمياً في البرمجة والذكاء الاصطناعي والأمن السيبراني.",
-                manchesterShort: "إحدى أضخم الجامعات البريطانية المرموقة لإدارة الأعمال والابتكار.",
-                utmShort: "الجامعة الهندسية والتكنولوجية الأولى بالمنطقة.",
-                aydinShort: "جامعة تركية متميزة تدعم التدريس باللغة الإنجليزية في قلب إسطنبول.",
-                taylorShort: "الجامعة الخاصة الأولى في جنوب شرق آسيا لإدارة الأعمال والضيافة.",
-                procSubtitle: "خطوات التسجيل",
-                procTitle: "كيف تبدأ مع Scholar Link Ltd؟",
-                step1Title: "التواصل الأولي",
-                step1Desc: "تحديد الوجهة والتخصص المناسب مع مسؤول القبولات عبر الواتساب أو الإيميل.",
-                step2Title: "تجهيز وثائق التقديم",
-                step2Desc: "فحص وترجمة الشهادات وتوفير كافة متطلبات الجامعة المختارة.",
-                step3Title: "إصدار القبول الرسمي",
-                step3Desc: "متابعة ملفك لدى الجامعة حتى الحصول على خطاب القبول النهائي (Offer Letter).",
-                step4Title: "إجراءات الفيزا",
-                step4Desc: "توجيه الطالب خطوة بخطوة للحصول على التأشيرة الدراسية بكل يسر.",
-                formSubtitle: "تواصل مباشر",
-                formTitle: "تواصل مع مستشارينا اليوم",
-                formDesc: "فريق Scholar Link Ltd جاهز للإجابة على جميع الاستفسارات الخاصة بالقبولات والتخصصات والفيزا الدراسية.",
-                phoneLabel: "الواتساب المباشر (اضغط للتواصل)",
-                emailLabel: "البريد الإلكتروني الرسمي",
-                locationLabel: "نطاق الخدمات",
-                address: "ماليزيا، بريطانيا، أمريكا، تركيا وحول العالم",
-                contactBadge: "تواصل مباشر وسريع",
-                socialContactTitle: "تواصل معنا عبر منصات التواصل الاجتماعي",
-                socialContactDesc: "مستشارو Scholar Link Ltd جاهزون للرد على كافة استفساراتكم حول القبولات والفيزا الدراسية مباشرة عبر المنصة الأنسب لكم.",
-                socialWa: "واتساب المباشر",
-                socialTg: "تليجرام",
-                socialMail: "البريد الإلكتروني",
-                socialIg: "إنستغرام",
-                socialFb: "فيسبوك",
-                socialLoc: "نطاق الخدمات",
-                socialLocVal: "ماليزيا وحول العالم",
-                ctaDirectWa: "مراسلة فورية عبر الواتساب",
-                copyright: "© 2026 Scholar Link Ltd. جميع الحقوق محفوظة.",
-                overviewTitle: "نبذة عن الجامعة",
-                degreesLabel: "المراحل المتاحة",
-                topMajorsLabel: "أبرز التخصصات",
-                applyUniWhatsApp: "قدم الآن عبر الواتساب",
-                closeModal: "إغلاق"
-            },
-            en: {
-                logoSub: "Global Academic Admissions Services",
-                navAbout: "About Us",
-                navServices: "Services",
-                navUniversities: "Global Universities",
-                navProcess: "Admission Steps",
-                navContact: "Contact Us",
-                navCTA: "Chat via WhatsApp",
-                heroBadge: "Your Trusted Gateway to Top Universities Worldwide",
-                heroTitle1: "Achieve Your Educational Dream with",
-                heroDescription: "We deliver guaranteed university offer letters and student visa counseling in Malaysia, UK, USA, Canada, Australia, Turkey, and worldwide.",
-                heroCTA1: "Contact Directly via WhatsApp",
-                heroCTA2: "Explore Universities",
-                stat1: "Admitted Students",
-                stat2: "Countries Worldwide",
-                stat3: "Partner Universities",
-                cardSub: "Officially Certified Global Educational Agency",
-                feature1Title: "Global University Offers",
-                feature1Desc: "Providing offer letters from reputable UK, European, and Asian universities",
-                feature2Title: "Student Visa Guidance",
-                feature2Desc: "Comprehensive embassy requirements and student visa support",
-                feature3Title: "Qualification Assessment",
-                feature3Desc: "Assisting students in choosing optimal programs globally",
-                aboutSubtitle: "Who We Are",
-                aboutDesc1: "Scholar Link Ltd is a premier educational firm specializing in university admissions and student visas across a global network of accredited universities.",
-                aboutDesc2: "We streamline all academic procedures from document preparation to offer issuance and successful visa processing for international students.",
-                aboutFeat1: "Extensive University Partnerships",
-                aboutFeat2: "Full Visa File Guidance",
-                aboutCardText: "Guiding students to leading public & private universities worldwide",
-                servicesSubtitle: "Academic Services",
-                servicesTitle: "Our Services for Worldwide Students",
-                srv1Title: "University Admissions",
-                srv1Desc: "Securing placements in top-tier public and private universities for Bachelor's, Master's, and PhD.",
-                srv2Title: "Visa Processing",
-                srv2Desc: "Full tracking of student visas and preparing embassy & immigration requirements.",
-                srv3Title: "Language Institutes",
-                srv3Desc: "Enrolling students in international language centers for IELTS and TOEFL preparation.",
-                srv4Title: "Academic Counseling",
-                srv4Desc: "Directing students to in-demand future careers and matching destinations.",
-                uniSubtitle: "Destinations & Universities",
-                uniTitle: "Featured Universities Worldwide",
-                uniDesc: "Click on any university card to view an overview, top majors, and details.",
-                uniGov: "Public",
-                uniPvt: "Private",
-                viewDetails: "Click for details",
-                umShort: "Malaysia's top-ranked university excelling in Medicine, Engineering, and Sciences.",
-                apuShort: "Global leader in Computer Science, Artificial Intelligence, and Cybersecurity.",
-                manchesterShort: "Prestigious British Russell Group university renowned for Business & Innovation.",
-                utmShort: "The leading engineering and technology research university in Southeast Asia.",
-                aydinShort: "Premier Turkish university offering English-medium programs in the heart of Istanbul.",
-                taylorShort: "Top private university in SE Asia known for Business, Design & Hospitality.",
-                procSubtitle: "Registration Process",
-                procTitle: "How to Start with Scholar Link Ltd?",
-                step1Title: "Initial Contact",
-                step1Desc: "Select destination and program with our counselor via WhatsApp or Email.",
-                step2Title: "Document Preparation",
-                step2Desc: "Reviewing and translating transcripts to fulfill university requirements.",
-                step3Title: "Official Offer Issuance",
-                step3Desc: "Tracking your application until receiving the official Offer Letter.",
-                step4Title: "Visa Application",
-                step4Desc: "Guiding the student step-by-step to obtain the study visa smoothly.",
-                formSubtitle: "Direct Inquiry",
-                formTitle: "Speak with Our Counselors Today",
-                formDesc: "The Scholar Link Ltd team is ready to answer all your questions regarding admissions, majors, and visas.",
-                phoneLabel: "Direct WhatsApp (Click to chat)",
-                emailLabel: "Official Email Address",
-                locationLabel: "Global Coverage",
-                address: "Malaysia, UK, USA, Turkey & Worldwide",
-                contactBadge: "Fast & Direct Contact",
-                socialContactTitle: "Connect With Us On Social Media",
-                socialContactDesc: "Scholar Link Ltd counselors are ready to answer all your admission and visa inquiries through your preferred platform.",
-                socialWa: "Direct WhatsApp",
-                socialTg: "Telegram",
-                socialMail: "Official Email",
-                socialIg: "Instagram",
-                socialFb: "Facebook",
-                socialLoc: "Coverage Area",
-                socialLocVal: "Malaysia & Worldwide",
-                ctaDirectWa: "Instant Chat via WhatsApp",
-                copyright: "© 2026 Scholar Link Ltd. All rights reserved.",
-                overviewTitle: "University Overview",
-                degreesLabel: "Available Degrees",
-                topMajorsLabel: "Top Majors",
-                applyUniWhatsApp: "Apply Now via WhatsApp",
-                closeModal: "Close"
-            }
-        };
-
-        const uniData = {
-            um: {
-                title: "Universiti Malaya (UM)",
-                country: "🇲🇾 Malaysia",
-                rank: "QS Rank #60",
-                location: "Kuala Lumpur, Malaysia",
-                img: "https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?auto=format&fit=crop&w=800&q=80",
-                desc: {
-                    ar: "جامعة مالايا هي أقدم وأعرق جامعة حكومية في ماليزيا. تُصنف ضمن أفضل 60 جامعة عالمياً وفق QS، وتتميز بكلياتها الطبية والهندسية المتقدمة والمستشفيات الجامعية التابعة لها.",
-                    en: "Universiti Malaya is Malaysia's oldest and premier public research university ranked #60 globally by QS. It excels in Medicine, Engineering, Law, and Natural Sciences."
-                },
-                degrees: "BSc, MSc, PhD",
-                majors: {
-                    ar: "الطب، الهندسة المدنية، إدارة الأعمال، علوم الحاسوب",
-                    en: "Medicine, Civil Engineering, Business, Computer Science"
-                }
-            },
-            apu: {
-                title: "APU University",
-                country: "🇲🇾 Malaysia",
-                rank: "5-Star Tech Uni",
-                location: "Technology Park, Kuala Lumpur",
-                img: "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80",
-                desc: {
-                    ar: "جامعة آسيا والمحيط الهادئ للتكنولوجيا والابتكار (APU) هي الوجهة الأولى في المنطقة للتخصصات البرمجية، الذكاء الاصطناعي، والأمن السيبراني وتوفر فرصة شهادات مزدوجة مع جامعة دي مونتفورت البريطانية.",
-                    en: "Asia Pacific University (APU) is a premier technology university renowned for Artificial Intelligence, Software Engineering, and Cyber Security with dual-degree options with DMU UK."
-                },
-                degrees: "Diploma, BSc, MSc, PhD",
-                majors: {
-                    ar: "الذكاء الاصطناعي، البرمجة، الأمن السيبراني، تحليل البيانات",
-                    en: "Artificial Intelligence, Software Eng, Cyber Security, Data Analytics"
-                }
-            },
-            manchester: {
-                title: "University of Manchester",
-                country: "🇬🇧 United Kingdom",
-                rank: "QS Rank #32",
-                location: "Manchester, United Kingdom",
-                img: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80",
-                desc: {
-                    ar: "جامعة مانشستر هي عضو بارز في مجموعة 'راسل' للجامعات البريطانية الكبرى. تتميز بمخرجات بحثية فائقة وتصنيف عالمي متقدم في التجارة والابتكار التكنولوجي والهندسة.",
-                    en: "The University of Manchester is a prestigious Russell Group member in the UK, ranked #32 globally, famous for Business, Innovation, Finance, and Advanced Engineering."
-                },
-                degrees: "BSc, MSc, PhD",
-                majors: {
-                    ar: "إدارة الأعمال، المالية، الهندسة الميكانيكية، العلوم الحيوية",
-                    en: "Business, Finance, Mechanical Eng, Bioscience"
-                }
-            },
-            utm: {
-                title: "Universiti Teknologi Malaysia (UTM)",
-                country: "🇲🇾 Malaysia",
-                rank: "Engineering #1",
-                location: "Johor Bahru & Kuala Lumpur",
-                img: "https://images.unsplash.com/photo-1592280771190-3e2e4d571952?auto=format&fit=crop&w=800&q=80",
-                desc: {
-                    ar: "تعتبر جامعة UTM الصرح الهندسي والأكاديمي الأول في ماليزيا للعلوم والتكنولوجيا والتصاميم الهندسة والمعمارية المتقدمة مع اعترافات دولية واسعة.",
-                    en: "UTM is Malaysia's leading engineering and technological public research university, specializing in innovation, architecture, robotics, and industrial technology."
-                },
-                degrees: "BSc, MSc, PhD",
-                majors: {
-                    ar: "الهندسة الكهربائية، الهندسة المعمارية، النفط والغاز",
-                    en: "Electrical Eng, Architecture, Petroleum Eng, Robotics"
-                }
-            },
-            aydin: {
-                title: "Istanbul Aydin University",
-                country: "🇹🇷 Turkey",
-                rank: "Top Turkish Private",
-                location: "Istanbul, Turkey",
-                img: "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=800&q=80",
-                desc: {
-                    ar: "جامعة إسطنبول أيدن من أضخم الجامعات التركية الخاصة المعترف بها دولياً. تتميز بحرم جامعي حديث في قلب إسطنبول وتدريس أغلب التخصصات باللغة الإنجليزية.",
-                    en: "Istanbul Aydin University is a premier international university in Turkey with state-of-the-art medical and engineering labs, fully taught in English."
-                },
-                degrees: "Associate, BSc, MSc, PhD",
-                majors: {
-                    ar: "طب الأسنان، الطب البشري، الهندسة المدنية، الإدارة",
-                    en: "Dentistry, Human Medicine, Civil Eng, Management"
-                }
-            },
-            taylor: {
-                title: "Taylor's University",
-                country: "🇲🇾 Malaysia",
-                rank: "QS Rank #284",
-                location: "Subang Jaya, Malaysia",
-                img: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80",
-                desc: {
-                    ar: "جامعة تايلورز هي الجامعة الخاصة رقم 1 في ماليزيا وجنوب شرق آسيا، وتتميز ببيئة تعليمية فاخرة وتخصصات قوية في الضيافة وإدارة الأعمال والتصميم.",
-                    en: "Taylor's University is ranked Southeast Asia's #1 private university, famous for Business Administration, Hospitality, Architecture, and Pharmacy."
-                },
-                degrees: "Diploma, BSc, MSc, PhD",
-                majors: {
-                    ar: "إدارة الضيافة والسياحة، إدارة الأعمال، الصيدلة، التصميم",
-                    en: "Hospitality Management, Business, Pharmacy, Design"
-                }
-            }
-        };
-
-        let currentLang = 'ar';
-
-        function selectLanguage(lang) {
-            currentLang = lang;
-            document.getElementById('langModal').classList.add('hidden');
-            applyLanguage();
-        }
-
-        function toggleLanguage() {
-            currentLang = currentLang === 'ar' ? 'en' : 'ar';
-            applyLanguage();
-        }
-
-        function applyLanguage() {
-            const html = document.documentElement;
-            html.lang = currentLang;
-            html.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-
-            document.getElementById('langBtnText').innerText = currentLang === 'ar' ? 'EN' : 'العربية';
-
-            const heroTextContainer = document.getElementById('heroTextContainer');
-            if (heroTextContainer) {
-                if (currentLang === 'en') {
-                    heroTextContainer.classList.remove('text-right');
-                    heroTextContainer.classList.add('text-left');
-                } else {
-                    heroTextContainer.classList.remove('text-left');
-                    heroTextContainer.classList.add('text-right');
-                }
-            }
-
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (translations[currentLang][key]) {
-                    el.innerText = translations[currentLang][key];
-                }
-            });
-
-            lucide.createIcons();
-        }
-
-        function openUniModal(uniKey) {
-            const uni = uniData[uniKey];
-            if (!uni) return;
-
-            document.getElementById('modalUniImg').src = uni.img;
-            document.getElementById('modalUniTitle').innerText = uni.title;
-            document.getElementById('modalUniCountry').innerText = uni.country;
-            document.getElementById('modalUniRank').innerText = uni.rank;
-            document.getElementById('modalUniLocText').innerText = uni.location;
-            document.getElementById('modalUniDesc').innerText = uni.desc[currentLang];
-            document.getElementById('modalUniDegrees').innerText = uni.degrees;
-            document.getElementById('modalUniMajors').innerText = uni.majors[currentLang];
-
-            document.getElementById('uniDetailsModal').classList.remove('hidden');
-        }
-
-        function closeUniModal() {
-            document.getElementById('uniDetailsModal').classList.add('hidden');
-        }
-
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            const successBox = document.getElementById('formSuccess');
-            successBox.classList.remove('hidden');
-            event.target.reset();
-            setTimeout(() => {
-                successBox.classList.add('hidden');
-            }, 6000);
-        }
-
-        window.onload = function() {
-            lucide.createIcons();
-        };
-    </script>
+const root=document.documentElement,btn=document.getElementById('langBtn');
+const setLang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';document.title=l==='ar'?'Scholar Link Ltd | استشارات الدراسة وبناء ملف التقديم':'Scholar Link Ltd | Study & career consultation and application files';
+try{localStorage.setItem('sl-lang',l)}catch(e){}};
+btn.addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
+let saved=null;try{saved=localStorage.getItem('sl-lang')}catch(e){}
+if(saved==='en')setLang('en');
+}
+</script>
 </body>
 </html>
